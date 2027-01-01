@@ -2,7 +2,7 @@
 
 [Documentation index](README.md)
 
-How to get what's on `main` to TestFlight testers and the App Store. The TestFlight steps come from shipping `0.1.0 (2)` on Nov 2, 2026. The App Store steps come from submitting `1.0.0 (1)` on Nov 16, 2026; the full walkthrough is in [App Store launch](app-store-launch.md).
+How to get what's on `main` to TestFlight testers and the App Store. The TestFlight steps come from shipping `0.1.0 (2)` on Nov 2, 2026. The App Store steps come from shipping `1.0.0 (1)` (submitted Nov 16, 2026; live Jan 1, 2027); the full walkthrough is in [App Store launch](app-store-launch.md).
 
 An agent can do step 1 and read the repo. Everything from step 2 on needs the owner's Apple account: CloudKit Console, a signed Xcode archive, and App Store Connect.
 
@@ -104,7 +104,7 @@ Testers with automatic updates on in TestFlight get it on their own. Others get 
 
 ## 6. Release on the App Store
 
-Not done yet. For the first release, follow [App Store launch](app-store-launch.md): agreements, in-app purchases, screenshots, privacy label, age rating, and submission. The open gates are in [#142](https://github.com/TannerBarcelos/RoamReady/issues/142).
+First shipped with `1.0.0 (1)` on Jan 1, 2027 ([App Store](https://apps.apple.com/us/app/roamready-camping-planner/id6829317929)). For the full first-release walkthrough (agreements, in-app purchases, screenshots, privacy label, age rating, and submission), see [App Store launch](app-store-launch.md).
 
 1. Set a new **Marketing Version** under the target's **Versioning** settings, then archive and upload as in step 3. Test that build on TestFlight first.
 2. In App Store Connect, open the **Distribution** tab and create a new version with the same number.
@@ -120,4 +120,16 @@ Add a row for each upload, so the next release knows what to compare against for
 | --- | --- | --- | --- |
 | `0.1.0 (1)` | Oct 31, 2026 | not recorded | Initial schema |
 | `0.1.0 (2)` | Nov 2, 2026 | `d63d902` | `DishItem`: `amountValue`, `unitValue`, `categoryValue`, `have`. `TripMeal`: `hasStructuredAmounts`. `SavedCampground`: `wouldNotGo`, `wouldNotReturn`. New model: `GroceryAmountOverride`. |
-| `1.0.0 (1)` | Nov 16, 2026 | `76a6bdd` | None (no model changes since `0.1.0 (2)`). First App Store submission, with the RoamReady Pro group, Monthly, Yearly, and Lifetime. See [App Store launch](app-store-launch.md). |
+| `1.0.0 (1)` | Nov 16, 2026 (live Jan 1, 2027) | `76a6bdd` | None (no model changes since `0.1.0 (2)`). First App Store release — live on the [App Store](https://apps.apple.com/us/app/roamready-camping-planner/id6829317929) (id `6829317929`). Details below and in [App Store launch](app-store-launch.md). |
+
+### `1.0.0 (1)` — App Store launch
+
+- **Listing:** **RoamReady: Camping Planner** (App Store id `6829317929`) — https://apps.apple.com/us/app/roamready-camping-planner/id6829317929
+- **Pricing & IAPs:** Free download with **RoamReady Pro** (Monthly, Yearly, and Lifetime), all approved.
+- **Review & release timeline:**
+  - **Nov 16, 2026:** Submitted `1.0.0 (1)` for review.
+  - **Nov 17, 2026:** Apple asked for more information under Guideline 2.1.
+  - **Dec 30, 2026 (3:09 PM PT):** Resubmitted with a device screen recording and the written answers.
+  - **Jan 1, 2027 (2:45 PM PT):** Entered **In Review**.
+  - **Jan 1, 2027 (3:03 PM PT):** Approved (**Ready for Distribution**) and auto-released (**Automatically release this version**, no phased release); live on the App Store at 3:03 PM PT.
+- **Age rating update (Jan 1, 2027):** Answered Apple's new age rating questions (**Location Sharing:** No, **Dating:** No). The rating stays **4+**, and the changes ship with the next version.

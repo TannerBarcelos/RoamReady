@@ -2,7 +2,7 @@
 
 [Documentation index](README.md) · [Release guide](release-guide.md) · [Pricing](monetization.md) · [Listing copy](app-store-listing.md)
 
-How RoamReady 1.0 actually got to the App Store (submitted Nov 16, 2026), written so the next release, or a different app, can follow it. It's split by how often you do each part:
+How RoamReady 1.0 actually got to the App Store (submitted Nov 16, 2026; live Jan 1, 2027), written so the next release, or a different app, can follow it. It's split by how often you do each part:
 
 - **[Once per Apple account](#part-1-once-per-apple-account)**: agreements, banking, tax, sandbox tester.
 - **[Once per app](#part-2-once-per-app-first-release)**: in-app purchases, privacy label, age rating, compliance, screenshots, listing, the first submission.
@@ -138,7 +138,7 @@ The **Header** asset (Product Page › Header and Search Results, 3840 × 1646 o
 - **Category:** Travel, with Lifestyle as the secondary.
 - **Content Rights:** No. Apple Maps and Weather are Apple frameworks, not third-party content.
 - **License Agreement:** Apple's Standard License (the paywall's Terms link points to it).
-- **Age rating:** answer honestly; RoamReady came out **4+** (with the local equivalents in Brazil, Korea, and Vietnam). Answer **Yes** to an AI assistant if asked, described as general camping help from Apple's on-device model. Campground websites open in Safari, which isn't unrestricted web access.
+- **Age rating:** answer honestly; RoamReady came out **4+** (with the local equivalents in Brazil, Korea, and Vietnam). Answer **Yes** to an AI assistant if asked, described as general camping help from Apple's on-device model. Campground websites open in Safari, which isn't unrestricted web access. On Jan 1, 2027, the new Location Sharing and Dating questions were both answered **No**; the rating stays **4+** and the changes ship with the next version.
 - Skip **App Encryption Documentation**, **App Store Server Notifications**, and **App-Specific Shared Secret**. Those are for apps with custom encryption, a server, or old receipt validation.
 
 ### 2.6 App Privacy (sidebar › Trust & Safety › App Privacy)
@@ -197,7 +197,7 @@ Choose **Manually release this version**. Review usually takes 1–2 days; quest
 
 ### 3.2 If App Review asks for information (Guideline 2.1)
 
-On Nov 18, 2026, 1.0.0 (1) came back as **Rejected, 2.1 Information Needed**. Nothing was wrong with the build. Apple asked for a screen recording and five answers in **App Review Information › Notes**, and then a resubmission. The subscriptions stayed **Ready for Review** and go back in with the version. No new build is needed.
+On Nov 17, 2026, 1.0.0 (1) came back as **Rejected, 2.1 Information Needed**. Nothing was wrong with the build. Apple asked for a screen recording and five answers in **App Review Information › Notes**, and then a resubmission. The subscriptions stayed **Ready for Review** and go back in with the version. No new build is needed. Resubmitted Dec 30, 2026 (3:09 PM PT), entered **In Review** Jan 1, 2027 (2:45 PM PT), and was approved Jan 1, 2027 (3:03 PM PT).
 
 **1. Record on a physical device.** Use the latest iOS release (Settings › General › Software Update says it's up to date) and the **same build** you submitted, installed from TestFlight. TestFlight purchases are free, so the trial can be shown for real.
 
@@ -258,7 +258,9 @@ For future versions, keep these notes in the Notes field, so reviewers have the 
 
 ## Part 4: Launch day
 
-After the status reads **Pending Developer Release**:
+`1.0.0 (1)` went live on Jan 1, 2027 at 3:03 PM PT via **Automatically release this version** (no phased release): [RoamReady: Camping Planner](https://apps.apple.com/us/app/roamready-camping-planner/id6829317929).
+
+For a manual release, after the status reads **Pending Developer Release**:
 
 1. **Release This Version.** It's live within a few hours.
 2. **Friends & Family code:** Lifetime › Offer Codes › `Friends & Family` › **Create Custom Codes**, with a limited number of redemptions (friends plus a few spares) and an expiry date. Share `https://apps.apple.com/redeem?ctx=offercodes&id=6829317929&code=CODE` with `CODE` replaced. **Deactivate** stops it if it leaks.
